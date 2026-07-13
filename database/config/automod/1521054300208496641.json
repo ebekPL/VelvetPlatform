@@ -1,0 +1,56 @@
+{
+    "enabled": true,
+    "spam": {
+        "enabled": true,
+        "limit": 5,
+        "window": 5,
+        "action": "delete"
+    },
+    "flood": {
+        "enabled": true,
+        "limit": 5,
+        "window": 5,
+        "action": "timeout"
+    },
+    "duplicate": {
+        "enabled": true,
+        "limit": 3,
+        "window": 10,
+        "action": "delete"
+    },
+    "links": {
+        "enabled": true,
+        "action": "delete"
+    },
+    "invites": {
+        "enabled": true,
+        "action": "delete"
+    },
+    "mentions": {
+        "enabled": true,
+        "limit": 5,
+        "action": "warn"
+    },
+    "caps": {
+        "enabled": true,
+        "percent": 70,
+        "action": "delete"
+    },
+    "emojis": {
+        "enabled": false,
+        "limit": 10,
+        "action": "delete"
+    },
+    "attachments": {
+        "enabled": false,
+        "action": "delete"
+    },
+    "profanity": {
+        "enabled": false,
+        "action": "warn"
+    },
+    "scam": {
+        "enabled": true,
+        "action": "ban"
+    }
+}
